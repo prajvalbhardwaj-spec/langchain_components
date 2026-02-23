@@ -1,0 +1,24 @@
+# LangChain Core
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+openai
+
+# Anthropic Integration
+langchain-anthropic
+
+
+
+
+langchain-google-genai
+python-dotenv
+
+langchain_community
+pypdf
+faiss-cpu
+
+duckduckgo-search 
+langchain-experimental
+ddgs
